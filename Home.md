@@ -19,6 +19,7 @@ You will need to create a config.py file that has the following stored in variab
 
 These will automatically be imported into the main script from your created `config.py` file when running the simple command in the command-line.
 
+**See example config.py file below**
 
 ```
 #----------------------------------------------------------------
