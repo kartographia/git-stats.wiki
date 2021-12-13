@@ -2,7 +2,7 @@
 
 # Required Libraries
 * python version 3+
-* pydriller
+* pydriller https://pypi.org/project/PyDriller/
 
 
 # Running this project
