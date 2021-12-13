@@ -12,9 +12,9 @@ Run this project via a command-line that has access to a python3 installation, e
 
 # Other requirements for this project 
 You will need to create a config.py file that has the following stored in variables:
-* The repository link you would like to track - variable REPO_LINK
-* The repository location on your file system - variable LOCAL_PROJECT_DIRECTORY
-* The directories you wish to ignore when adding up the "modified lines" count - variable IGNORE_DIRECTORY
+* The repository link you would like to track - variable String REPO_LINK
+* The repository location on your file system - variable String LOCAL_PROJECT_DIRECTORY
+* The directories you wish to ignore when adding up the "modified lines" count - list object IGNORE_DIRECTORY
 * The list of nicknamed contributors and their relative GitHub Usernames - dictionary (key-value pairs) object CONTRIBUTORS
 
 These will automatically be imported into the main script from your created `config.py` file when running the simple command in the command-line.
