@@ -20,7 +20,7 @@ You will need to create a config.py file that has the following stored in variab
 These will automatically be imported into the main script from your created `config.py` file when running the simple command in the command-line.
 
 
-
+```
 #----------------------------------------------------------------
 # the list of contributors and their relative github usernames
 # Note: the key is the name that will be used in the report.
@@ -38,3 +38,4 @@ IGNORE_DIRECTORY = [".git", "temp", ".github", "target", "models", "data","lib"]
 REPO_LINK = "https://github.com/<username>/<repo>"
 
 #---------------------------------------------------------------
+```
