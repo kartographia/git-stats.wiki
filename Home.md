@@ -15,8 +15,8 @@ Run this project via a command-line that has access to a python3 installation, e
 * `-maxLines <int>` -- declare a maximum number of lines modified per tracked commit (default is 1000) -- **optional**
 * `-v` -- verbose output -- **optional**
 
-example: ``python3 stats.py -exportCSV /home/kartographia/file.csv -end 12/1/2021 -start 11/1/2021 -v`
-`
+example: `python3 stats.py -exportCSV /home/kartographia/file.csv -end 12/1/2021 -start 11/1/2021 -v`
+
 
 
 # Other requirements for this project 
