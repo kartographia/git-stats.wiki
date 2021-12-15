@@ -9,7 +9,7 @@
 Run this project via a command-line that has access to a python3 installation, enter the project directory where **stats.py** file is located and run
 `python3 stats.py -exportCSV /home/kartographia/file.csv -end 12/1/2021 -start 11/1/2021 -v`
 
-## options of this command
+## Options
 * `-exportCSV <path/to/file.csv>` -- directory and filename with csv extension to export to -- **required**
 * `-start <m/d/y format date>` -- start date for querying GitHub repository (m/d/y format - if not declared all records will be returned) -- **optional**
 * `-end <m/d/y format date>` -- end date for querying GitHub repository (m/d/y format - if not declared all records will be returned) --**optional**
