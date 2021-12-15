@@ -6,8 +6,7 @@
 
 
 # Running this project
-Run this project via a command-line that has access to a python3 installation, enter the project directory where **stats.py** file is located and run
-`python3 stats.py -exportCSV /home/kartographia/file.csv -end 12/1/2021 -start 11/1/2021 -v`
+Run this project via a command-line that has access to a python3 installation, enter the project directory where **stats.py** file is located and run the command with the following options: 
 
 ## Options
 * `-exportCSV <path/to/file.csv>` -- directory and filename with csv extension to export to -- **required**
@@ -15,6 +14,9 @@ Run this project via a command-line that has access to a python3 installation, e
 * `-end <m/d/y format date>` -- end date for querying GitHub repository (m/d/y format - if not declared all records will be returned) --**optional**
 * `-maxLines <int>` -- declare a maximum number of lines modified per tracked commit (default is 1000) -- **optional**
 * `-v` -- verbose output -- **optional**
+
+example: ``python3 stats.py -exportCSV /home/kartographia/file.csv -end 12/1/2021 -start 11/1/2021 -v`
+`
 
 
 # Other requirements for this project 
