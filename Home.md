@@ -14,8 +14,8 @@ Run this project via a command-line that has access to a python3 installation, e
 * `-end <m/d/y format date>` -- end date for querying GitHub repository (m/d/y format - if not declared all records will be returned) --**optional**
 * `-maxLines <int>` -- declare a maximum number of lines modified per tracked commit (default is 1000) -- **optional**
 * `-v` -- verbose output -- **optional**
-
-example: `python3 stats.py -exportCSV /home/kartographia/file.csv -end 12/1/2021 -start 11/1/2021 -v`
+* `-nickname` -- enter the repository nickname set in config.py to use (this contains all of the data needed to target the correct repository)
+example: `python3 stats.py -exportCSV /home/kartographia/file.csv -nickname BlueWave -end 12/1/2021 -start 11/1/2021 -v`
 
 
 
