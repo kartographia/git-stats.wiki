@@ -39,7 +39,7 @@ configGroup = {
     # the list of contributors and their relative github usernames
     # Note: the key is the name that will be used in the report.
     # use command "git shortlog --summary --numbered --email" to get the usernames associated with each email.
-    "project1":{
+    "project1Nickname":{
         "CONTRIBUTORS": {
             "person1": ["person1GithubCommitUsername1","person1GithubCommitUsername2"],
             "person2": ["person2GithubCommitUsername1"],
@@ -58,7 +58,7 @@ configGroup = {
     # the list of contributors and their relative github usernames
     # Note: the key is the name that will be used in the report.
     # use command "git shortlog --summary --numbered --email" to get the usernames associated with each email.
-    "project2":{
+    "project2Nickname":{
         "CONTRIBUTORS": {
             "person1": ["person1GithubCommitUsername1","person1GithubCommitUsername2"],
             "person2": ["person2GithubCommitUsername1"],
@@ -74,7 +74,7 @@ configGroup = {
     },
     
     #------------------------ Project 3 ----------------------------------------
-    "project3":{
+    "project3Nickname":{
         "CONTRIBUTORS": {
             "person1": ["person1GithubCommitUsername1","person1GithubCommitUsername2"],
             "person2": ["person2GithubCommitUsername1"],
